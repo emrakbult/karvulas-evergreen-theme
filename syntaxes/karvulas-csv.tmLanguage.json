@@ -27,6 +27,16 @@
         "column-1": {
             "patterns": [
                 {
+                    "name": "meta.column.1.csv",
+                    "begin": "\"(?=(?:[^\"\\r\\n]|\"\")*\\r?$)",
+                    "end": "\"(?!\")",
+                    "patterns": [
+                        {
+                            "match": "\"\""
+                        }
+                    ]
+                },
+                {
                     "begin": "((?:\"(?:[^\"]|\"\")*\"|[^,\\r\\n]*))(,)",
                     "beginCaptures": {
                         "1": {
@@ -55,6 +65,16 @@
         },
         "column-2": {
             "patterns": [
+                {
+                    "name": "meta.column.2.csv",
+                    "begin": "\"(?=(?:[^\"\\r\\n]|\"\")*\\r?$)",
+                    "end": "\"(?!\")",
+                    "patterns": [
+                        {
+                            "match": "\"\""
+                        }
+                    ]
+                },
                 {
                     "begin": "((?:\"(?:[^\"]|\"\")*\"|[^,\\r\\n]*))(,)",
                     "beginCaptures": {
@@ -85,6 +105,16 @@
         "column-3": {
             "patterns": [
                 {
+                    "name": "meta.column.3.csv",
+                    "begin": "\"(?=(?:[^\"\\r\\n]|\"\")*\\r?$)",
+                    "end": "\"(?!\")",
+                    "patterns": [
+                        {
+                            "match": "\"\""
+                        }
+                    ]
+                },
+                {
                     "begin": "((?:\"(?:[^\"]|\"\")*\"|[^,\\r\\n]*))(,)",
                     "beginCaptures": {
                         "1": {
@@ -114,6 +144,16 @@
         "column-4": {
             "patterns": [
                 {
+                    "name": "meta.column.4.csv",
+                    "begin": "\"(?=(?:[^\"\\r\\n]|\"\")*\\r?$)",
+                    "end": "\"(?!\")",
+                    "patterns": [
+                        {
+                            "match": "\"\""
+                        }
+                    ]
+                },
+                {
                     "begin": "((?:\"(?:[^\"]|\"\")*\"|[^,\\r\\n]*))(,)",
                     "beginCaptures": {
                         "1": {
@@ -142,6 +182,16 @@
         },
         "column-5": {
             "patterns": [
+                {
+                    "name": "meta.column.5.csv",
+                    "begin": "\"(?=(?:[^\"\\r\\n]|\"\")*\\r?$)",
+                    "end": "\"(?!\")",
+                    "patterns": [
+                        {
+                            "match": "\"\""
+                        }
+                    ]
+                },
                 {
                     "begin": "((?:\"(?:[^\"]|\"\")*\"|[^,\\r\\n]*))(,)",
                     "beginCaptures": {

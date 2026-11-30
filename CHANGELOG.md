@@ -2,6 +2,23 @@
 
 ## Unreleased
 
+## 2026-11-30
+
+### Changed
+
+- Rebalanced the C# palette around forest green declarations and types, brick red control flow, blue methods, and quieter slate punctuation.
+- Aligned C# TextMate and Roslyn colors for common syntax, with deeper gold for numeric and boolean types and literals, cyan string delimiters, and consistent colors for XML documentation markup.
+- Rebalanced Rust syntax and rust-analyzer semantic colors around green declarations and types, brick red control flow, blue calls and macros, and slate punctuation. Kept string contents distinct from format fields and colored numeric separators with their literals.
+- Extended the green palette to Python, JavaScript, TypeScript and TSX. Used brick red for control flow, blue for calls, and slate for operators and punctuation across TextMate and semantic rules.
+- Made element and key names green across HTML, XML, AXAML, JSON, JSONC and TOML, and coordinated CSS selectors and properties with those colors.
+- Kept CSV header and data colors aligned and softened separators. Matched Markdown Preview headings to the source palette and tuned fenced code colors for its mint background.
+
+### Fixed
+
+- Preserved CSV column colors across line breaks inside quoted fields.
+- Corrected TOML string colors, JavaScript and TypeScript template expressions, Python decorator names, and CSS custom property references.
+- Restored syntax accents in Markdown source fences and corrected JSON literal and C# type colors in Markdown Preview.
+
 ## 0.7.1 - 2026-10-09
 
 ### Changed

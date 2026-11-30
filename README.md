@@ -16,21 +16,20 @@ Available theme:
 
 ## Language Support
 
-Karvulas Evergreen Light uses dedicated syntax palettes for individual languages. These palettes apply to source editors; the rendered Markdown Preview has its own heading and code colors.
+Karvulas Evergreen Light uses dedicated syntax palettes for individual languages. Forest green leads key syntax roles across the palettes. Markdown Preview uses the same heading colors and adjusts code colors for its mint background.
 
-- **Avalonia XAML (AXAML):** Blue elements, green attributes, red namespaces and punctuation, cyan values, and slate comments
-- **XML:** Coordinated colors for elements, attributes, namespaces, values, entities, declarations, comments, and CDATA
-- **C#:** Green directives and class names, blue modifiers, control keywords, and methods, red punctuation, cyan strings, and gold numbers
-- **Rust:** Green declarations, including `static`, and type names; red modifiers, control keywords, operators, and punctuation; blue functions, macros, and lifetimes; cyan strings; and gold primitive types, numbers, and booleans, with matching rust-analyzer semantic colors
-- **Python:** Red imports, declarations, and classes; blue control keywords; green modules and functions; cyan strings; and gold built-in types, numbers, and language constants
-- **JavaScript:** Green module and variable declarations, blue control keywords and modifiers, red functions, cyan strings, and gold numbers and booleans
-- **TypeScript / TSX:** JavaScript-coordinated colors for types, interfaces, enums, decorators, and JSX elements and attributes
-- **HTML:** Blue elements, green attributes, cyan values, red punctuation and entities, gold doctype declarations, and slate comments
-- **CSS:** Green properties and class selectors, blue element and ID selectors, red functions and pseudo selectors, cyan colors and strings, and gold numbers
-- **JSON / JSONC:** Green keys, cyan strings, gold numbers, red constants and punctuation, with slate comments in JSONC
-- **TOML:** Green keys, blue table names, cyan strings, gold numbers, booleans, and dates, red punctuation, and slate comments, with matching Taplo semantic key colors
-- **CSV:** Five repeating column colors for comma-separated files, with each first-row header matching its column's values
-- **Markdown:** Graduated green headings, green heading and list markers, colored emphasis, gold inline code, blue links, and green table pipes
+- **Avalonia XAML (AXAML) and XML:** Green elements, deep green namespace prefixes, blue attributes and entities, cyan values, and slate punctuation
+- **C#:** Forest green for declarations and types, deep green for modifiers and namespaces, brick red for control flow, blue for methods, cyan for text literals, gold for numeric and boolean types and values, and slate for operators and punctuation
+- **Rust:** Forest green for declarations and types, deep green for modifiers and modules, brick red for control flow, blue for functions and macros, cyan for strings and lifetimes, gold for numbers and booleans, and slate for operators and punctuation
+- **Python:** Green declarations and types, deep green imports and decorators, brick red control flow, blue functions, cyan text, and gold built-in types and constants
+- **JavaScript:** Green declarations and classes, deep green module keywords and modifiers, brick red control flow, blue calls, cyan text, and gold literals
+- **TypeScript / TSX:** The JavaScript palette extends to green types, interfaces and enums, plus distinct colors for JSX tags, components and attributes
+- **HTML:** Green elements, blue attributes and entities, cyan values, gold doctype declarations, and slate punctuation
+- **CSS:** Green selectors and properties, blue functions and pseudo selectors, brick red conditional at-rules, cyan colors and strings, and gold numbers and units
+- **JSON / JSONC:** Green keys, cyan strings, gold numbers and constants, blue escapes, and slate punctuation
+- **TOML:** Green keys, deep green table names, cyan text, gold numbers, booleans and dates, and slate punctuation. Taplo semantic keys match the source colors
+- **CSV:** Five repeating column colors with matching headers and values and quiet slate separators
+- **Markdown:** Graduated green headings, green list markers and table pipes, gold inline code, blue links, and slate punctuation
 - **Other languages:** Quoted strings use the shared cyan color; other text uses the theme's base colors until a dedicated palette is added
 
 TOML syntax highlighting is included for `.toml`, `Cargo.lock`, and `uv.lock` files. **Even Better TOML** (Taplo) is optional for validation, completion, and formatting; its semantic key colors also match the theme.
