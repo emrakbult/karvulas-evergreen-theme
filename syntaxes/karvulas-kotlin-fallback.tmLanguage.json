@@ -1,0 +1,38 @@
+{
+    "name": "Karvulas Kotlin Fallback",
+    "scopeName": "karvulas.kotlin.fallback",
+    "injectionSelector": "R:source.kotlin - comment - string - meta.import.kotlin - meta.package.kotlin",
+    "patterns": [
+        {
+            "match": "(?<!::class|\\.class)(?<=\\bclass|\\binterface|\\bobject|\\btypealias)[ \\t]+(\u0060[^\u0060\\r\\n]+\u0060|[\\p{L}_][\\p{L}\\p{N}_]*)",
+            "captures": {
+                "1": { "name": "entity.name.type.kotlin" }
+            }
+        },
+        {
+            "match": "(?<=\\bpackage|\\bimport)[ \\t]+([\\p{L}_][\\p{L}\\p{N}_]*(?:\\.[\\p{L}_][\\p{L}\\p{N}_]*)*)",
+            "captures": {
+                "1": { "name": "entity.name.package.kotlin" }
+            }
+        },
+        {
+            "name": "entity.name.type.annotation.kotlin",
+            "match": "(?<=@)(?<!\\w@)[\\p{L}_][\\p{L}\\p{N}_]*(?:[.:][\\p{L}_][\\p{L}\\p{N}_]*)*"
+        },
+        {
+            "name": "string.quoted.single.kotlin",
+            "match": "'(?:[^'\\\\\\r\\n]|(\\\\(?:u[0-9a-fA-F]{4}|[btnr'\"\\\\$])))'",
+            "captures": {
+                "1": { "name": "constant.character.escape.kotlin" }
+            }
+        },
+        {
+            "name": "entity.name.function.call.kotlin",
+            "match": "\u0060[^\u0060\\r\\n]+\u0060(?=[ \\t]*\\()|\\b[\\p{L}_][\\p{L}\\p{N}_]*(?=[ \\t]*\\()"
+        },
+        {
+            "name": "punctuation.separator.kotlin",
+            "match": "[{}()\\[\\],;]"
+        }
+    ]
+}

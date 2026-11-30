@@ -1187,6 +1187,270 @@
             "settings": { "foreground": "#BA1A1A", "fontStyle": "underline" }
         },
         // =====================================================
+        // C and C++: declarations, preprocessing, values, and punctuation
+        // =====================================================
+        {
+            "name": "C / C++ - Base Text",
+            "scope": [
+                "source.c",
+                "source.cpp"
+            ],
+            "settings": {
+                "foreground": "#3F3F3F"
+            }
+        },
+        {
+            "name": "C / C++ - Comments",
+            "scope": [
+                "source.c comment",
+                "source.c comment punctuation",
+                "source.c comment storage.type",
+                "source.c comment keyword",
+                "source.c comment variable.parameter",
+                "source.cpp comment",
+                "source.cpp comment punctuation",
+                "source.cpp comment storage.type",
+                "source.cpp comment keyword",
+                "source.cpp comment variable.parameter"
+            ],
+            "settings": {
+                "foreground": "#64748B"
+            }
+        },
+        {
+            "name": "C / C++ - Declaration Keywords",
+            "scope": [
+                "source.c storage.type",
+                "source.c keyword.other.typedef",
+                "source.c keyword.other.requires",
+                "source.c keyword.other.concept",
+                "source.cpp storage.type",
+                "source.cpp keyword.other.typedef",
+                "source.cpp keyword.other.using.directive",
+                "source.cpp keyword.other.requires",
+                "source.cpp keyword.other.concept"
+            ],
+            "settings": {
+                "foreground": "#008548"
+            }
+        },
+        {
+            "name": "C / C++ - Modifiers",
+            "scope": [
+                "source.c storage.modifier",
+                "source.c storage.type.modifier",
+                "source.c storage.type.extern",
+                "source.c variable.language.this",
+                "source.cpp storage.modifier",
+                "source.cpp storage.type.modifier",
+                "source.cpp storage.type.extern",
+                "source.cpp variable.language.this"
+            ],
+            "settings": {
+                "foreground": "#005E3C"
+            }
+        },
+        {
+            "name": "C / C++ - Control Keywords",
+            "scope": [
+                "source.c keyword.control",
+                "source.cpp keyword.control"
+            ],
+            "settings": {
+                "foreground": "#AA3A28"
+            }
+        },
+        {
+            "name": "C / C++ - Preprocessor Directives",
+            "scope": [
+                "source.c keyword.control.directive",
+                "source.cpp keyword.control.directive"
+            ],
+            "settings": {
+                "foreground": "#005E3C"
+            }
+        },
+        {
+            "name": "C / C++ - Types",
+            "scope": [
+                "source.c entity.name.type",
+                "source.c support.type",
+                "source.cpp entity.name.type",
+                "source.cpp support.type"
+            ],
+            "settings": {
+                "foreground": "#008548"
+            }
+        },
+        {
+            "name": "C / C++ - Builtin Types",
+            "scope": [
+                "source.c storage.type.built-in",
+                "source.c storage.type.primitive",
+                "source.c storage.type.integral",
+                "source.c support.type.stdint",
+                "source.cpp storage.type.built-in",
+                "source.cpp storage.type.primitive",
+                "source.cpp storage.type.integral",
+                "source.cpp support.type.stdint"
+            ],
+            "settings": {
+                "foreground": "#986D00"
+            }
+        },
+        {
+            "name": "C / C++ - Namespaces and Qualifiers",
+            "scope": [
+                "source.c entity.name.namespace",
+                "source.c entity.name.scope-resolution",
+                "source.c entity.name.label",
+                "source.cpp entity.name.namespace",
+                "source.cpp entity.name.scope-resolution",
+                "source.cpp entity.name.label"
+            ],
+            "settings": {
+                "foreground": "#005E3C"
+            }
+        },
+        {
+            "name": "C / C++ - Functions and Macros",
+            "scope": [
+                "source.c entity.name.function",
+                "source.c entity.name.other.preprocessor.macro",
+                "source.c support.function",
+                "source.cpp entity.name.function",
+                "source.cpp entity.name.other.preprocessor.macro",
+                "source.cpp support.function"
+            ],
+            "settings": {
+                "foreground": "#155FD6"
+            }
+        },
+        {
+            "name": "C / C++ - Attributes",
+            "scope": [
+                "source.c entity.other.attribute",
+                "source.c support.other.attribute",
+                "source.cpp entity.other.attribute",
+                "source.cpp support.other.attribute"
+            ],
+            "settings": {
+                "foreground": "#005E3C"
+            }
+        },
+        {
+            "name": "C / C++ - Fields",
+            "scope": [
+                "source.c variable.other.member",
+                "source.c variable.other.property",
+                "source.c variable.other.object.property",
+                "source.cpp variable.other.member",
+                "source.cpp variable.other.property",
+                "source.cpp variable.other.object.property",
+                "source.cpp entity.name.function.call.initializer"
+            ],
+            "settings": {
+                "foreground": "#080808"
+            }
+        },
+        {
+            "name": "C / C++ - Parameters",
+            "scope": [
+                "source.c variable.parameter",
+                "source.cpp variable.parameter"
+            ],
+            "settings": {
+                "foreground": "#3F3F3F"
+            }
+        },
+        {
+            "name": "C / C++ - Enum Values",
+            "scope": [
+                "source.c variable.other.enummember",
+                "source.cpp variable.other.enummember"
+            ],
+            "settings": {
+                "foreground": "#155FD6"
+            }
+        },
+        {
+            "name": "C / C++ - Numbers and Constants",
+            "scope": [
+                "source.c constant.numeric",
+                "source.c constant.language",
+                "source.c support.constant",
+                "source.c keyword.other.unit",
+                "source.c keyword.operator.plus.exponent",
+                "source.c keyword.operator.minus.exponent",
+                "source.cpp constant.numeric",
+                "source.cpp constant.language",
+                "source.cpp support.constant",
+                "source.cpp keyword.other.unit",
+                "source.cpp keyword.operator.plus.exponent",
+                "source.cpp keyword.operator.minus.exponent"
+            ],
+            "settings": {
+                "foreground": "#986D00"
+            }
+        },
+        {
+            "name": "C / C++ - Strings and Characters",
+            "scope": [
+                "source.c string.quoted",
+                "source.c string.unquoted",
+                "source.c punctuation.definition.string",
+                "source.cpp string.quoted",
+                "source.cpp string.unquoted",
+                "source.cpp punctuation.definition.string"
+            ],
+            "settings": {
+                "foreground": "#007B96"
+            }
+        },
+        {
+            "name": "C / C++ - String Escapes",
+            "scope": [
+                "source.c constant.character.escape",
+                "source.cpp constant.character.escape"
+            ],
+            "settings": {
+                "foreground": "#155FD6"
+            }
+        },
+        {
+            "name": "C / C++ - Operators and Punctuation",
+            "scope": [
+                "source.c keyword.operator",
+                "source.c punctuation",
+                "source.c meta.brace",
+                "source.c storage.modifier.pointer",
+                "source.c storage.modifier.reference",
+                "source.c storage.modifier.array.bracket",
+                "source.c constant.other.placeholder",
+                "source.cpp keyword.operator",
+                "source.cpp punctuation",
+                "source.cpp meta.brace",
+                "source.cpp storage.modifier.pointer",
+                "source.cpp storage.modifier.reference",
+                "source.cpp storage.modifier.array.bracket",
+                "source.cpp constant.other.placeholder"
+            ],
+            "settings": {
+                "foreground": "#526273"
+            }
+        },
+        {
+            "name": "C / C++ - Invalid",
+            "scope": [
+                "source.c invalid.illegal",
+                "source.cpp invalid.illegal"
+            ],
+            "settings": {
+                "foreground": "#BA1A1A",
+                "fontStyle": "underline"
+            }
+        },
+        // =====================================================
         // C#: base text and keywords
         // =====================================================
         {
@@ -1542,6 +1806,152 @@
             "settings": {
                 "foreground": "#BA1A1A",
                 "fontStyle": "underline"
+            }
+        },
+        // =====================================================
+        // Kotlin: declarations, types, functions, and literals
+        // =====================================================
+        {
+            "name": "Kotlin - Base Text",
+            "scope": "source.kotlin",
+            "settings": {
+                "foreground": "#3F3F3F"
+            }
+        },
+        {
+            "name": "Kotlin - Declarations",
+            "scope": [
+                "source.kotlin storage.type",
+                "source.kotlin keyword.hard"
+            ],
+            "settings": {
+                "foreground": "#008548"
+            }
+        },
+        {
+            "name": "Kotlin - Modifiers",
+            "scope": [
+                "source.kotlin storage.modifier",
+                "source.kotlin keyword.soft"
+            ],
+            "settings": {
+                "foreground": "#005E3C"
+            }
+        },
+        {
+            "name": "Kotlin - Packages and Imports",
+            "scope": [
+                "source.kotlin entity.name.package",
+                "source.kotlin meta.import keyword.soft",
+                "source.kotlin keyword.hard.package"
+            ],
+            "settings": {
+                "foreground": "#005E3C"
+            }
+        },
+        {
+            "name": "Kotlin - Control Flow",
+            "scope": "source.kotlin keyword.control",
+            "settings": {
+                "foreground": "#AA3A28"
+            }
+        },
+        {
+            "name": "Kotlin - Types",
+            "scope": [
+                "source.kotlin entity.name.type",
+                "source.kotlin support.type"
+            ],
+            "settings": {
+                "foreground": "#008548"
+            }
+        },
+        {
+            "name": "Kotlin - Functions",
+            "scope": "source.kotlin entity.name.function",
+            "settings": {
+                "foreground": "#155FD6"
+            }
+        },
+        {
+            "name": "Kotlin - Annotations",
+            "scope": [
+                "source.kotlin entity.name.function.annotation",
+                "source.kotlin entity.name.type.annotation",
+                "source.kotlin entity.name.type.annotation-site",
+                "source.kotlin punctuation.definition.annotation"
+            ],
+            "settings": {
+                "foreground": "#005E3C"
+            }
+        },
+        {
+            "name": "Kotlin - Receiver Keywords",
+            "scope": "source.kotlin variable.language.this",
+            "settings": {
+                "foreground": "#005E3C"
+            }
+        },
+        {
+            "name": "Kotlin - Strings and Characters",
+            "scope": [
+                "source.kotlin string.quoted",
+                "source.kotlin punctuation.definition.string"
+            ],
+            "settings": {
+                "foreground": "#007B96"
+            }
+        },
+        {
+            "name": "Kotlin - String Escapes",
+            "scope": "source.kotlin constant.character.escape",
+            "settings": {
+                "foreground": "#155FD6"
+            }
+        },
+        {
+            "name": "Kotlin - Interpolated Values",
+            "scope": [
+                "source.kotlin variable.other.interpolated",
+                "source.kotlin variable.string-escape",
+                "source.kotlin meta.template.expression"
+            ],
+            "settings": {
+                "foreground": "#3F3F3F"
+            }
+        },
+        {
+            "name": "Kotlin - Numbers and Constants",
+            "scope": [
+                "source.kotlin constant.numeric",
+                "source.kotlin constant.language"
+            ],
+            "settings": {
+                "foreground": "#986D00"
+            }
+        },
+        {
+            "name": "Kotlin - Operators and Punctuation",
+            "scope": [
+                "source.kotlin punctuation",
+                "source.kotlin keyword.operator",
+                "source.kotlin storage.type.function.arrow",
+                "source.kotlin punctuation.definition.template-expression"
+            ],
+            "settings": {
+                "foreground": "#526273"
+            }
+        },
+        {
+            "name": "Kotlin - Comments",
+            "scope": [
+                "source.kotlin comment",
+                "source.kotlin comment keyword.other.documentation",
+                "source.kotlin comment variable.parameter",
+                "source.kotlin comment entity.name.type"
+            ],
+            "settings": {
+                "foreground": "#64748B"
             }
         },
         // =====================================================
@@ -3088,6 +3498,7 @@
                 "text.html.markdown meta.embedded.block constant.numeric",
                 "text.html.markdown meta.embedded.block constant.language",
                 "text.html.markdown meta.embedded.block keyword.type",
+                "text.html.markdown meta.embedded.block storage.type.built-in",
                 "text.html.markdown meta.embedded.block support.type.primitive",
                 "text.html.markdown meta.embedded.block entity.name.type.numeric",
                 "text.html.markdown meta.embedded.block entity.name.type.primitive"
@@ -3099,6 +3510,8 @@
             "scope": [
                 "text.html.markdown meta.embedded.block keyword.operator",
                 "text.html.markdown meta.embedded.block storage.type.function.arrow",
+                "text.html.markdown meta.embedded.block storage.modifier.pointer",
+                "text.html.markdown meta.embedded.block storage.modifier.reference",
                 "text.html.markdown meta.embedded.block meta.template.expression",
                 "text.html.markdown meta.embedded.block meta.interpolation"
             ],
@@ -3229,6 +3642,64 @@
     ],
     "semanticTokenColors": {
         // =====================================================
+        // C and C++: IntelliSense and clangd semantic highlighting
+        // =====================================================
+        "namespace:c": "#005E3C",
+        "type:c": "#008548",
+        "class:c": "#008548",
+        "struct:c": "#008548",
+        "enum:c": "#008548",
+        "typeParameter:c": "#008548",
+        "type.defaultLibrary:c": "#986D00",
+        "function:c": "#155FD6",
+        "method:c": "#155FD6",
+        "macro:c": "#155FD6",
+        "enumMember:c": "#155FD6",
+        "property:c": "#080808",
+        "parameter:c": "#3F3F3F",
+        "variable:c": "#3F3F3F",
+        "variable.readonly:c": "#986D00",
+        "number:c": "#986D00",
+        "string:c": "#007B96",
+        "comment:c": "#64748B",
+        "operator:c": "#526273",
+        "bracket:c": "#526273",
+        "modifier:c": "#005E3C",
+        "label:c": "#005E3C",
+        "namespace:cpp": "#005E3C",
+        "type:cpp": "#008548",
+        "class:cpp": "#008548",
+        "struct:cpp": "#008548",
+        "enum:cpp": "#008548",
+        "typeParameter:cpp": "#008548",
+        "type.defaultLibrary:cpp": "#986D00",
+        "function:cpp": "#155FD6",
+        "method:cpp": "#155FD6",
+        "macro:cpp": "#155FD6",
+        "enumMember:cpp": "#155FD6",
+        "property:cpp": "#080808",
+        "parameter:cpp": "#3F3F3F",
+        "variable:cpp": "#3F3F3F",
+        "variable.readonly:cpp": "#986D00",
+        "number:cpp": "#986D00",
+        "string:cpp": "#007B96",
+        "comment:cpp": "#64748B",
+        "operator:cpp": "#526273",
+        "bracket:cpp": "#526273",
+        "modifier:cpp": "#005E3C",
+        "label:cpp": "#005E3C",
+        "templateType:cpp": "#008548",
+        "concept:cpp": "#008548",
+        "*.deduced:cpp": "#986D00",
+        "*.constructorOrDestructor:cpp": "#155FD6",
+        "templateFunction:cpp": "#155FD6",
+        "operatorOverload:cpp": "#155FD6",
+        "memberOperatorOverload:cpp": "#155FD6",
+        "newOperator:cpp": "#526273",
+        "numberLiteral:cpp": "#986D00",
+        "stringLiteral:cpp": "#007B96",
+        "customLiteral:cpp": "#155FD6",
+        // =====================================================
         // C#: Roslyn semantic highlighting
         // =====================================================
         // Keep generic keyword tokens unstyled so TextMate can distinguish
@@ -3298,6 +3769,27 @@
         "jsonPropertyName:csharp": "#008548",
         "jsonConstructorName:csharp": "#008548",
         "excludedCode:csharp": "#94A3B8",
+        // =====================================================
+        // Kotlin: language-server semantic highlighting
+        // =====================================================
+        // Let TextMate distinguish different kinds of keywords.
+        "namespace:kotlin": "#005E3C",
+        "type:kotlin": "#008548",
+        "class:kotlin": "#008548",
+        "interface:kotlin": "#008548",
+        "enum:kotlin": "#008548",
+        "typeParameter:kotlin": "#008548",
+        "function:kotlin": "#155FD6",
+        "method:kotlin": "#155FD6",
+        "enumMember:kotlin": "#155FD6",
+        "decorator:kotlin": "#005E3C",
+        "parameter:kotlin": "#3F3F3F",
+        "variable:kotlin": "#3F3F3F",
+        "property:kotlin": "#080808",
+        "string:kotlin": "#007B96",
+        "number:kotlin": "#986D00",
+        "operator:kotlin": "#526273",
+        "comment:kotlin": "#64748B",
         // =====================================================
         // Rust: rust-analyzer semantic highlighting
         // =====================================================

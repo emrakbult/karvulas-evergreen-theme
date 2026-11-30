@@ -20,7 +20,9 @@ Karvulas Evergreen Light uses dedicated syntax palettes for individual languages
 
 - **Avalonia XAML (AXAML) and XML:** Green elements, deep green namespace prefixes, blue attributes and entities, cyan values, and slate punctuation
 - **C#:** Forest green for declarations and types, deep green for modifiers and namespaces, brick red for control flow, blue for methods, cyan for text literals, gold for numeric and boolean types and values, and slate for operators and punctuation
+- **C and C++:** Green declarations, types and templates, deep green modifiers and preprocessor directives, blue functions and macros, brick red control flow, cyan strings, gold literals, and slate operators and punctuation. Includes semantic colors for IntelliSense and clangd
 - **Rust:** Forest green for declarations and types, deep green for modifiers and modules, brick red for control flow, blue for functions and macros, cyan for strings and lifetimes, gold for numbers and booleans, and slate for operators and punctuation
+- **Kotlin:** Green declarations and types, deep green annotations and imports, brick red control flow, blue functions, cyan strings, gold numbers and constants, and slate operators and punctuation
 - **Python:** Green declarations and types, deep green imports and decorators, brick red control flow, blue functions, cyan text, and gold built-in types and constants
 - **JavaScript:** Green declarations and classes, deep green module keywords and modifiers, brick red control flow, blue calls, cyan text, and gold literals
 - **TypeScript / TSX:** The JavaScript palette extends to green types, interfaces and enums, plus distinct colors for JSX tags, components and attributes
@@ -33,6 +35,8 @@ Karvulas Evergreen Light uses dedicated syntax palettes for individual languages
 - **Other languages:** Quoted strings use the shared cyan color; other text uses the theme's base colors until a dedicated palette is added
 
 TOML syntax highlighting is included for `.toml`, `Cargo.lock`, and `uv.lock` files. **Even Better TOML** (Taplo) is optional for validation, completion, and formatting; its semantic key colors also match the theme.
+
+Kotlin syntax colors use a language extension such as [Kotlin by JetBrains](https://marketplace.visualstudio.com/items?itemName=jetbrains.kotlin-server).
 
 ## Installation
 

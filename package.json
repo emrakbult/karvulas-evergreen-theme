@@ -53,6 +53,11 @@
                 "injectTo": ["source.rust"]
             },
             {
+                "scopeName": "karvulas.kotlin.fallback",
+                "path": "./syntaxes/karvulas-kotlin-fallback.tmLanguage.json",
+                "injectTo": ["source.kotlin"]
+            },
+            {
                 "language": "toml",
                 "scopeName": "source.toml",
                 "path": "./syntaxes/karvulas-toml.tmLanguage.json"

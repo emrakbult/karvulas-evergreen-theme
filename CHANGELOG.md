@@ -4,6 +4,11 @@
 
 ## 2026-11-30
 
+### Added
+
+- Added Evergreen palettes for C and C++, with TextMate colors for declarations, types, templates, preprocessing, functions, and literals, plus semantic colors for IntelliSense and clangd.
+- Added an Evergreen Kotlin palette with TextMate and semantic colors for declarations, types, functions, annotations, literals, and punctuation.
+
 ### Changed
 
 - Rebalanced the C# palette around forest green declarations and types, brick red control flow, blue methods, and quieter slate punctuation.
