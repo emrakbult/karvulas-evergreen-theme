@@ -2,7 +2,7 @@
     "name": "karvulas-evergreen-theme",
     "displayName": "Karvulas Evergreen Theme",
     "description": "A light Visual Studio Code theme with language-specific syntax colors.",
-    "version": "0.8.0",
+    "version": "0.9.0",
     "icon": "logo.png",
     "publisher": "Karvulas",
     "license": "MIT",
@@ -39,6 +39,20 @@
                 "extensions": [".toml"],
                 "filenames": ["Cargo.lock", "uv.lock"],
                 "configuration": "./syntaxes/karvulas-toml-language-configuration.json"
+            },
+            {
+                "id": "xaml",
+                "aliases": ["XAML"],
+                "extensions": [".xaml"],
+                "configuration": "./syntaxes/karvulas-xaml-language-configuration.json"
+            },
+            {
+                "id": "dotenv",
+                "aliases": ["Dotenv"],
+                "extensions": [".env"],
+                "filenames": [".env"],
+                "filenamePatterns": [".env.*"],
+                "configuration": "./syntaxes/karvulas-dotenv-language-configuration.json"
             }
         ],
         "grammars": [
@@ -61,6 +75,16 @@
                 "language": "toml",
                 "scopeName": "source.toml",
                 "path": "./syntaxes/karvulas-toml.tmLanguage.json"
+            },
+            {
+                "language": "xaml",
+                "scopeName": "text.xml.xaml",
+                "path": "./syntaxes/karvulas-xaml.tmLanguage.json"
+            },
+            {
+                "language": "dotenv",
+                "scopeName": "source.dotenv.karvulas",
+                "path": "./syntaxes/karvulas-dotenv.tmLanguage.json"
             }
         ],
         "markdown.previewStyles": [

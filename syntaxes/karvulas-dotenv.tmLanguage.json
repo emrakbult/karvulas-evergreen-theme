@@ -1,0 +1,79 @@
+{
+    "name": "Karvulas Dotenv",
+    "scopeName": "source.dotenv.karvulas",
+    "patterns": [
+        { "include": "#comment" },
+        { "include": "#assignment" }
+    ],
+    "repository": {
+        "comment": {
+            "match": "#.*$",
+            "name": "comment.line.dotenv"
+        },
+        "assignment": {
+            "begin": "^[ \\t]*(?:(export)[ \\t]+)?([A-Za-z_][\\w.-]*)[ \\t]*(=)[ \\t]*",
+            "beginCaptures": {
+                "1": { "name": "keyword.key.export.dotenv" },
+                "2": { "name": "variable.key.dotenv" },
+                "3": { "name": "keyword.operator.assignment.dotenv" }
+            },
+            "end": "$",
+            "contentName": "property.value.dotenv",
+            "patterns": [
+                { "include": "#comment" },
+                {
+                    "begin": "\\G\"",
+                    "end": "\"",
+                    "name": "string.quoted.double.dotenv",
+                    "patterns": [
+                        {
+                            "match": "\\\\(?:[nrtfbv\"'\\\\$]|u[0-9A-Fa-f]{4})",
+                            "name": "constant.character.escape.dotenv"
+                        },
+                        { "include": "#expansion" }
+                    ]
+                },
+                {
+                    "begin": "\\G'",
+                    "end": "'",
+                    "name": "string.quoted.single.dotenv"
+                },
+                {
+                    "match": "\\G[+-]?(?:0[xX][0-9a-fA-F]+|0[bB][01]+|0[oO][0-7]+|(?:[0-9]+(?:\\.[0-9]*)?|\\.[0-9]+)(?:[eE][+-]?[0-9]+)?)(?=[ \\t]*(?:#|$))",
+                    "name": "constant.numeric.dotenv"
+                },
+                {
+                    "match": "\\G(?i:true|false|null)(?=[ \\t]*(?:#|$))",
+                    "name": "constant.language.dotenv"
+                },
+                { "include": "#expansion" }
+            ]
+        },
+        "expansion": {
+            "patterns": [
+                {
+                    "begin": "(\\$\\{)([A-Za-z_][A-Za-z0-9_]*)(:?[+?=-])?(?=[^\"'#\\r\\n]*\\})",
+                    "beginCaptures": {
+                        "1": { "name": "keyword.interpolation.begin.dotenv" },
+                        "2": { "name": "variable.interpolation.dotenv" },
+                        "3": { "name": "keyword.operator.expansion.dotenv" }
+                    },
+                    "end": "(\\})|(?=[\"'#]|$)",
+                    "endCaptures": {
+                        "1": { "name": "keyword.interpolation.end.dotenv" }
+                    },
+                    "patterns": [
+                        { "include": "#expansion" }
+                    ]
+                },
+                {
+                    "match": "(\\$)([A-Za-z_][A-Za-z0-9_]*)",
+                    "captures": {
+                        "1": { "name": "keyword.interpolation.begin.dotenv" },
+                        "2": { "name": "variable.interpolation.dotenv" }
+                    }
+                }
+            ]
+        }
+    }
+}

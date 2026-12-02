@@ -38,7 +38,7 @@ body.vscode-light:is([data-vscode-theme-id="Karvulas Evergreen Light"], [data-vs
 }
 
 body.vscode-light:is([data-vscode-theme-id="Karvulas Evergreen Light"], [data-vscode-theme-name="Karvulas Evergreen Light"]) :is(.hljs-keyword, .hljs-selector-tag, .hljs-name, .hljs-type, .hljs-class, .hljs-title.class_, .hljs-section) {
-    color: #007A45;
+    color: #007A3C;
 }
 
 body.vscode-light:is([data-vscode-theme-id="Karvulas Evergreen Light"], [data-vscode-theme-name="Karvulas Evergreen Light"]) :is(.hljs-built_in, .hljs-builtin-name, .hljs-title:not(.class_), .hljs-attr, .hljs-attribute, .hljs-link, .hljs-symbol) {
@@ -50,7 +50,7 @@ body.vscode-light:is([data-vscode-theme-id="Karvulas Evergreen Light"], [data-vs
 }
 
 body.vscode-light:is([data-vscode-theme-id="Karvulas Evergreen Light"], [data-vscode-theme-name="Karvulas Evergreen Light"]) :is(.hljs-number, .hljs-literal, .hljs-literal .hljs-keyword) {
-    color: #876000;
+    color: #B84900;
 }
 
 body.vscode-light:is([data-vscode-theme-id="Karvulas Evergreen Light"], [data-vscode-theme-name="Karvulas Evergreen Light"]) :is(.hljs-punctuation, .hljs-operator, .hljs-tag) {
@@ -69,15 +69,15 @@ body.vscode-light:is([data-vscode-theme-id="Karvulas Evergreen Light"], [data-vs
     color: #475569;
 }
 
-body.vscode-light:is([data-vscode-theme-id="Karvulas Evergreen Light"], [data-vscode-theme-name="Karvulas Evergreen Light"]) :is(.language-json, .language-jsonc, .language-toml) .hljs-attr {
-    color: #007A45;
+body.vscode-light:is([data-vscode-theme-id="Karvulas Evergreen Light"], [data-vscode-theme-name="Karvulas Evergreen Light"]) :is(.language-json, .language-jsonc, .language-toml, .language-yaml, .language-yml) .hljs-attr {
+    color: #007A3C;
 }
 
 /* The C# highlighter uses plain titles for both types and methods. */
 body.vscode-light:is([data-vscode-theme-id="Karvulas Evergreen Light"], [data-vscode-theme-name="Karvulas Evergreen Light"]) :is(.language-csharp, .language-cs, .language-c\#) .hljs-title:not(.hljs-function .hljs-title) {
-    color: #007A45;
+    color: #007A3C;
 }
 
 body.vscode-light:is([data-vscode-theme-id="Karvulas Evergreen Light"], [data-vscode-theme-name="Karvulas Evergreen Light"]) .language-toml .hljs-section {
-    color: #005E3C;
+    color: #006F43;
 }

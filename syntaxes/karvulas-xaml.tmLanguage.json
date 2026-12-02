@@ -1,0 +1,53 @@
+{
+    "name": "Karvulas XAML",
+    "scopeName": "text.xml.xaml",
+    "patterns": [
+        { "include": "text.xml" }
+    ],
+    "injections": {
+        "L:text.xml.xaml meta.tag string.quoted - meta.markup-extension.xaml - meta.tag.preprocessor": {
+            "patterns": [
+                { "include": "#markup-extension" }
+            ]
+        }
+    },
+    "repository": {
+        "markup-extension": {
+            "name": "meta.markup-extension.xaml",
+            "begin": "\\G(?<=(['\"]))(?=[ \\t]*\\{[ \\t]*[\\p{L}_])",
+            "end": "(?=\\1)",
+            "patterns": [
+                {
+                    "match": "(\\{)[ \\t]*(?:([\\p{L}_][\\w.-]*)(:))?([\\p{L}_][\\w.-]*)",
+                    "captures": {
+                        "1": { "name": "punctuation.separator.xaml" },
+                        "2": { "name": "entity.name.namespace.xaml" },
+                        "3": { "name": "punctuation.separator.xaml" },
+                        "4": { "name": "entity.name.type.markup-extension.xaml" }
+                    }
+                },
+                {
+                    "match": "\\b[\\p{L}_][\\w.-]*(?=[ \\t]*=)",
+                    "name": "entity.other.attribute-name.markup-extension.xaml"
+                },
+                {
+                    "match": "'[^'\"\\r\\n]*'|\"[^'\"\\r\\n]*\"",
+                    "name": "string.quoted.argument.xaml",
+                    "captures": {
+                        "0": {
+                            "patterns": [
+                                { "include": "text.xml#entity" }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "match": "[{},=:()\\[\\]]",
+                    "name": "punctuation.separator.xaml"
+                },
+                { "include": "text.xml#entity" },
+                { "include": "text.xml#bare-ampersand" }
+            ]
+        }
+    }
+}

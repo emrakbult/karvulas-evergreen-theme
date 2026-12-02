@@ -2,6 +2,17 @@
 
 ## Unreleased
 
+## 0.9.0 - 2026-12-02
+
+### Added
+
+- Added XAML colors for markup extensions, YAML colors for mapping keys, values, anchors and aliases, and bundled syntax highlighting for `.env` and `.env.*` files.
+
+### Changed
+
+- Made C# control-flow keywords, numeric and boolean types and literals, and declaration modifiers more vivid in TextMate and Roslyn.
+- Extended the C# palette to corresponding syntax and semantic roles in other supported languages, including Markdown source fences and rendered code colors.
+
 ## 2026-11-30
 
 ### Added

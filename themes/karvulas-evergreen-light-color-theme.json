@@ -632,14 +632,14 @@
                 "source.axaml entity.name.tag.localname.xml"
             ],
             "settings": {
-                "foreground": "#008548"
+                "foreground": "#009246"
             }
         },
         {
             "name": "AXAML - Element Namespaces",
             "scope": "source.axaml entity.name.tag.namespace.xml",
             "settings": {
-                "foreground": "#005E3C"
+                "foreground": "#006F43"
             }
         },
         {
@@ -656,7 +656,7 @@
             "name": "AXAML - Attribute Namespaces",
             "scope": "source.axaml entity.other.attribute-name.namespace.xml",
             "settings": {
-                "foreground": "#005E3C"
+                "foreground": "#006F43"
             }
         },
         {
@@ -785,12 +785,12 @@
                 "text.xml entity.name.tag.xml",
                 "text.xml entity.name.tag.localname.xml"
             ],
-            "settings": { "foreground": "#008548" }
+            "settings": { "foreground": "#009246" }
         },
         {
             "name": "XML - Element Namespaces",
             "scope": "text.xml entity.name.tag.namespace.xml",
-            "settings": { "foreground": "#005E3C" }
+            "settings": { "foreground": "#006F43" }
         },
         {
             "name": "XML - Attribute Names",
@@ -803,7 +803,7 @@
         {
             "name": "XML - Attribute Namespaces",
             "scope": "text.xml entity.other.attribute-name.namespace.xml",
-            "settings": { "foreground": "#005E3C" }
+            "settings": { "foreground": "#006F43" }
         },
         {
             "name": "XML - Namespace Separators",
@@ -814,7 +814,8 @@
             "name": "XML - Attribute Values",
             "scope": [
                 "text.xml string.quoted.double.xml",
-                "text.xml string.quoted.single.xml"
+                "text.xml string.quoted.single.xml",
+                "text.xml.xaml string.quoted.argument.xaml"
             ],
             "settings": { "foreground": "#007B96" }
         },
@@ -878,6 +879,29 @@
             }
         },
         // =====================================================
+        // XAML: markup extensions inside XML attribute values
+        // =====================================================
+        {
+            "name": "XAML - Markup Extension Names",
+            "scope": "text.xml.xaml entity.name.type.markup-extension.xaml",
+            "settings": { "foreground": "#009246" }
+        },
+        {
+            "name": "XAML - Markup Extension Namespaces",
+            "scope": "text.xml.xaml entity.name.namespace.xaml",
+            "settings": { "foreground": "#006F43" }
+        },
+        {
+            "name": "XAML - Markup Extension Arguments",
+            "scope": "text.xml.xaml entity.other.attribute-name.markup-extension.xaml",
+            "settings": { "foreground": "#155FD6" }
+        },
+        {
+            "name": "XAML - Markup Extension Punctuation",
+            "scope": "text.xml.xaml punctuation.separator.xaml",
+            "settings": { "foreground": "#526273" }
+        },
+        // =====================================================
         // HTML: tags, attributes, values, and embedded content
         // =====================================================
         {
@@ -920,7 +944,7 @@
                 "text.html.basic entity.name.tag.html",
                 "text.html.derivative entity.name.tag.html"
             ],
-            "settings": { "foreground": "#008548" }
+            "settings": { "foreground": "#009246" }
         },
         {
             "name": "HTML - Attribute Names",
@@ -1030,22 +1054,22 @@
         {
             "name": "CSS - Element Selectors",
             "scope": "source.css entity.name.tag",
-            "settings": { "foreground": "#005E3C" }
+            "settings": { "foreground": "#006F43" }
         },
         {
             "name": "CSS - Class Selectors",
             "scope": "source.css entity.other.attribute-name.class.css",
-            "settings": { "foreground": "#008548" }
+            "settings": { "foreground": "#009246" }
         },
         {
             "name": "CSS - ID Selectors",
             "scope": "source.css entity.other.attribute-name.id.css",
-            "settings": { "foreground": "#005E3C" }
+            "settings": { "foreground": "#006F43" }
         },
         {
             "name": "CSS - Attribute Selectors",
             "scope": "source.css entity.other.attribute-name.css",
-            "settings": { "foreground": "#005E3C" }
+            "settings": { "foreground": "#006F43" }
         },
         {
             "name": "CSS - Pseudo Selectors",
@@ -1061,7 +1085,7 @@
                 "source.css entity.other.namespace-prefix.css",
                 "source.css entity.name.function.namespace-prefix.css"
             ],
-            "settings": { "foreground": "#005E3C" }
+            "settings": { "foreground": "#006F43" }
         },
         {
             "name": "CSS - Property Names",
@@ -1070,7 +1094,7 @@
                 "source.css support.type.property-name.css",
                 "source.css support.type.vendored.property-name.css"
             ],
-            "settings": { "foreground": "#008548" }
+            "settings": { "foreground": "#009246" }
         },
         {
             "name": "CSS - Custom Properties",
@@ -1078,7 +1102,7 @@
                 "source.css variable.css",
                 "source.css variable.argument.css"
             ],
-            "settings": { "foreground": "#005E3C" }
+            "settings": { "foreground": "#006F43" }
         },
         {
             "name": "CSS - Property Values",
@@ -1092,7 +1116,7 @@
         {
             "name": "CSS - At Rules",
             "scope": "source.css keyword.control.at-rule",
-            "settings": { "foreground": "#AA3A28" }
+            "settings": { "foreground": "#CC2118" }
         },
         {
             "name": "CSS - Declaration At Rules",
@@ -1103,7 +1127,7 @@
                 "source.css keyword.control.at-rule.keyframes.css",
                 "source.css keyword.control.at-rule.layer.css"
             ],
-            "settings": { "foreground": "#005E3C" }
+            "settings": { "foreground": "#006F43" }
         },
         {
             "name": "CSS - Functions",
@@ -1139,17 +1163,17 @@
                 "source.css entity.other.keyframe-offset.css",
                 "source.css constant.other.unicode-range.css"
             ],
-            "settings": { "foreground": "#986D00" }
+            "settings": { "foreground": "#D95100" }
         },
         {
             "name": "CSS - Units",
             "scope": "source.css keyword.other.unit",
-            "settings": { "foreground": "#986D00" }
+            "settings": { "foreground": "#D95100" }
         },
         {
             "name": "CSS - Important Modifier",
             "scope": "source.css keyword.other.important.css",
-            "settings": { "foreground": "#AA3A28" }
+            "settings": { "foreground": "#CC2118" }
         },
         {
             "name": "CSS - Other Value Keywords",
@@ -1231,7 +1255,7 @@
                 "source.cpp keyword.other.concept"
             ],
             "settings": {
-                "foreground": "#008548"
+                "foreground": "#009246"
             }
         },
         {
@@ -1247,7 +1271,7 @@
                 "source.cpp variable.language.this"
             ],
             "settings": {
-                "foreground": "#005E3C"
+                "foreground": "#005433"
             }
         },
         {
@@ -1257,7 +1281,7 @@
                 "source.cpp keyword.control"
             ],
             "settings": {
-                "foreground": "#AA3A28"
+                "foreground": "#CC2118"
             }
         },
         {
@@ -1267,7 +1291,7 @@
                 "source.cpp keyword.control.directive"
             ],
             "settings": {
-                "foreground": "#005E3C"
+                "foreground": "#006F43"
             }
         },
         {
@@ -1279,7 +1303,7 @@
                 "source.cpp support.type"
             ],
             "settings": {
-                "foreground": "#008548"
+                "foreground": "#009246"
             }
         },
         {
@@ -1295,21 +1319,29 @@
                 "source.cpp support.type.stdint"
             ],
             "settings": {
-                "foreground": "#986D00"
+                "foreground": "#D95100"
             }
         },
         {
-            "name": "C / C++ - Namespaces and Qualifiers",
+            "name": "C / C++ - Namespaces",
             "scope": [
                 "source.c entity.name.namespace",
+                "source.cpp entity.name.namespace"
+            ],
+            "settings": {
+                "foreground": "#CC2118"
+            }
+        },
+        {
+            "name": "C / C++ - Qualifiers and Labels",
+            "scope": [
                 "source.c entity.name.scope-resolution",
                 "source.c entity.name.label",
-                "source.cpp entity.name.namespace",
                 "source.cpp entity.name.scope-resolution",
                 "source.cpp entity.name.label"
             ],
             "settings": {
-                "foreground": "#005E3C"
+                "foreground": "#006F43"
             }
         },
         {
@@ -1335,7 +1367,7 @@
                 "source.cpp support.other.attribute"
             ],
             "settings": {
-                "foreground": "#005E3C"
+                "foreground": "#006F43"
             }
         },
         {
@@ -1390,7 +1422,7 @@
                 "source.cpp keyword.operator.minus.exponent"
             ],
             "settings": {
-                "foreground": "#986D00"
+                "foreground": "#D95100"
             }
         },
         {
@@ -1479,7 +1511,7 @@
                 "source.cs storage.type"
             ],
             "settings": {
-                "foreground": "#008548"
+                "foreground": "#009246"
             }
         },
         {
@@ -1501,7 +1533,7 @@
                 "source.cs keyword.type.decimal.cs"
             ],
             "settings": {
-                "foreground": "#986D00"
+                "foreground": "#D95100"
             }
         },
         {
@@ -1521,14 +1553,14 @@
                 "source.cs variable.language.base.cs"
             ],
             "settings": {
-                "foreground": "#005E3C"
+                "foreground": "#006F43"
             }
         },
         {
             "name": "C# - Declaration Modifiers",
             "scope": "source.cs storage.modifier",
             "settings": {
-                "foreground": "#005E3C"
+                "foreground": "#005433"
             }
         },
         {
@@ -1538,14 +1570,14 @@
                 "source.cs storage.type.namespace.cs"
             ],
             "settings": {
-                "foreground": "#008548"
+                "foreground": "#009246"
             }
         },
         {
             "name": "C# - Expression Keywords",
             "scope": "source.cs keyword.operator.expression",
             "settings": {
-                "foreground": "#008548"
+                "foreground": "#009246"
             }
         },
         {
@@ -1555,7 +1587,7 @@
                 "source.cs keyword.operator.expression.await.cs"
             ],
             "settings": {
-                "foreground": "#AA3A28"
+                "foreground": "#CC2118"
             }
         },
         {
@@ -1565,7 +1597,7 @@
                 "source.cs keyword.operator.expression.query.where.cs"
             ],
             "settings": {
-                "foreground": "#AA3A28"
+                "foreground": "#CC2118"
             }
         },
         {
@@ -1579,7 +1611,7 @@
                 "source.cs storage.type.record.cs"
             ],
             "settings": {
-                "foreground": "#008548"
+                "foreground": "#009246"
             }
         },
         // =====================================================
@@ -1589,14 +1621,14 @@
             "name": "C# - Namespace Names",
             "scope": "source.cs entity.name.type.namespace.cs",
             "settings": {
-                "foreground": "#005E3C"
+                "foreground": "#CC2118"
             }
         },
         {
             "name": "C# - Type Names and Parameters",
             "scope": "source.cs entity.name.type",
             "settings": {
-                "foreground": "#008548"
+                "foreground": "#009246"
             }
         },
         // =====================================================
@@ -1633,7 +1665,7 @@
             "name": "C# - Event Names",
             "scope": "source.cs entity.name.variable.event.cs",
             "settings": {
-                "foreground": "#986D00"
+                "foreground": "#D95100"
             }
         },
         {
@@ -1659,7 +1691,7 @@
             "name": "C# - Constant Names",
             "scope": "source.cs variable.other.constant.cs",
             "settings": {
-                "foreground": "#986D00"
+                "foreground": "#D95100"
             }
         },
         {
@@ -1694,7 +1726,7 @@
             "name": "C# - Numbers",
             "scope": "source.cs constant.numeric",
             "settings": {
-                "foreground": "#986D00"
+                "foreground": "#D95100"
             }
         },
         {
@@ -1705,14 +1737,14 @@
                 "source.cs constant.language.boolean.cs"
             ],
             "settings": {
-                "foreground": "#986D00"
+                "foreground": "#D95100"
             }
         },
         {
             "name": "C# - Null Literal",
             "scope": "source.cs constant.language.null.cs",
             "settings": {
-                "foreground": "#986D00"
+                "foreground": "#D95100"
             }
         },
         {
@@ -1742,7 +1774,7 @@
                 "source.cs meta.preprocessor.cs punctuation.separator.hash.cs"
             ],
             "settings": {
-                "foreground": "#005E3C"
+                "foreground": "#006F43"
             }
         },
         {
@@ -1769,7 +1801,7 @@
                 "source.cs entity.other.attribute-name.cs"
             ],
             "settings": {
-                "foreground": "#008548"
+                "foreground": "#009246"
             }
         },
         {
@@ -1825,7 +1857,7 @@
                 "source.kotlin keyword.hard"
             ],
             "settings": {
-                "foreground": "#008548"
+                "foreground": "#009246"
             }
         },
         {
@@ -1835,25 +1867,31 @@
                 "source.kotlin keyword.soft"
             ],
             "settings": {
-                "foreground": "#005E3C"
+                "foreground": "#005433"
             }
         },
         {
-            "name": "Kotlin - Packages and Imports",
+            "name": "Kotlin - Package and Import Keywords",
             "scope": [
-                "source.kotlin entity.name.package",
                 "source.kotlin meta.import keyword.soft",
                 "source.kotlin keyword.hard.package"
             ],
             "settings": {
-                "foreground": "#005E3C"
+                "foreground": "#009246"
+            }
+        },
+        {
+            "name": "Kotlin - Package Names",
+            "scope": "source.kotlin entity.name.package",
+            "settings": {
+                "foreground": "#CC2118"
             }
         },
         {
             "name": "Kotlin - Control Flow",
             "scope": "source.kotlin keyword.control",
             "settings": {
-                "foreground": "#AA3A28"
+                "foreground": "#CC2118"
             }
         },
         {
@@ -1863,7 +1901,7 @@
                 "source.kotlin support.type"
             ],
             "settings": {
-                "foreground": "#008548"
+                "foreground": "#009246"
             }
         },
         {
@@ -1882,14 +1920,14 @@
                 "source.kotlin punctuation.definition.annotation"
             ],
             "settings": {
-                "foreground": "#005E3C"
+                "foreground": "#006F43"
             }
         },
         {
             "name": "Kotlin - Receiver Keywords",
             "scope": "source.kotlin variable.language.this",
             "settings": {
-                "foreground": "#005E3C"
+                "foreground": "#006F43"
             }
         },
         {
@@ -1927,7 +1965,7 @@
                 "source.kotlin constant.language"
             ],
             "settings": {
-                "foreground": "#986D00"
+                "foreground": "#D95100"
             }
         },
         {
@@ -1982,21 +2020,21 @@
                 "source.rust storage.type"
             ],
             "settings": {
-                "foreground": "#008548"
+                "foreground": "#009246"
             }
         },
         {
             "name": "Rust - Modifiers",
             "scope": "source.rust storage.modifier",
             "settings": {
-                "foreground": "#005E3C"
+                "foreground": "#005433"
             }
         },
         {
             "name": "Rust - Control Keywords",
             "scope": "source.rust keyword.control",
             "settings": {
-                "foreground": "#AA3A28"
+                "foreground": "#CC2118"
             }
         },
         {
@@ -2006,14 +2044,14 @@
                 "source.rust entity.name.module"
             ],
             "settings": {
-                "foreground": "#005E3C"
+                "foreground": "#CC2118"
             }
         },
         {
             "name": "Rust - Type Names",
             "scope": "source.rust entity.name.type",
             "settings": {
-                "foreground": "#008548"
+                "foreground": "#009246"
             }
         },
         {
@@ -2023,7 +2061,7 @@
                 "source.rust entity.name.type.primitive"
             ],
             "settings": {
-                "foreground": "#986D00"
+                "foreground": "#D95100"
             }
         },
         {
@@ -2050,7 +2088,7 @@
             "name": "Rust - Attributes",
             "scope": "source.rust meta.attribute.rust",
             "settings": {
-                "foreground": "#008548"
+                "foreground": "#009246"
             }
         },
         {
@@ -2077,7 +2115,7 @@
             "name": "Rust - Self and Super",
             "scope": "source.rust variable.language",
             "settings": {
-                "foreground": "#005E3C"
+                "foreground": "#006F43"
             }
         },
         {
@@ -2114,14 +2152,14 @@
                 "source.rust constant.language.bool"
             ],
             "settings": {
-                "foreground": "#986D00"
+                "foreground": "#D95100"
             }
         },
         {
             "name": "Rust - Named Constants",
             "scope": "source.rust constant.other.caps",
             "settings": {
-                "foreground": "#986D00"
+                "foreground": "#D95100"
             }
         },
         {
@@ -2174,7 +2212,7 @@
         {
             "name": "Python - Import Keywords",
             "scope": "source.python keyword.control.import.python",
-            "settings": { "foreground": "#005E3C" }
+            "settings": { "foreground": "#009246" }
         },
         {
             "name": "Python - Declaration Keywords",
@@ -2184,7 +2222,7 @@
                 "source.python storage.type.function.lambda.python",
                 "source.python storage.type.class.python"
             ],
-            "settings": { "foreground": "#008548" }
+            "settings": { "foreground": "#009246" }
         },
         {
             "name": "Python - Control Keywords",
@@ -2192,7 +2230,7 @@
                 "source.python keyword.control.flow.python",
                 "source.python storage.modifier.declaration.python"
             ],
-            "settings": { "foreground": "#AA3A28" }
+            "settings": { "foreground": "#CC2118" }
         },
         {
             "name": "Python - Function Names",
@@ -2212,7 +2250,7 @@
                 "source.python entity.other.inherited-class.python",
                 "source.python support.type.exception.python"
             ],
-            "settings": { "foreground": "#008548" }
+            "settings": { "foreground": "#009246" }
         },
         {
             "name": "Python - Decorators",
@@ -2220,7 +2258,7 @@
                 "source.python entity.name.function.decorator.python",
                 "source.python meta.function.decorator.python support.type.python"
             ],
-            "settings": { "foreground": "#005E3C" }
+            "settings": { "foreground": "#006F43" }
         },
         {
             "name": "Python - Self and Cls",
@@ -2230,12 +2268,12 @@
                 "source.python variable.parameter.function.language.special.self.python",
                 "source.python variable.parameter.function.language.special.cls.python"
             ],
-            "settings": { "foreground": "#005E3C" }
+            "settings": { "foreground": "#006F43" }
         },
         {
             "name": "Python - Magic Variables",
             "scope": "source.python support.variable.magic.python",
-            "settings": { "foreground": "#005E3C" }
+            "settings": { "foreground": "#006F43" }
         },
         {
             "name": "Python - Parameter Names",
@@ -2251,7 +2289,7 @@
                 "source.python support.type.python",
                 "source.python support.type.metaclass.python"
             ],
-            "settings": { "foreground": "#986D00" }
+            "settings": { "foreground": "#D95100" }
         },
         {
             "name": "Python - Strings",
@@ -2289,7 +2327,7 @@
                 "source.python storage.type.number.python",
                 "source.python storage.type.imaginary.number.python"
             ],
-            "settings": { "foreground": "#986D00" }
+            "settings": { "foreground": "#D95100" }
         },
         {
             "name": "Python - Language Constants",
@@ -2297,12 +2335,12 @@
                 "source.python constant.language.python",
                 "source.python constant.other.ellipsis.python"
             ],
-            "settings": { "foreground": "#986D00" }
+            "settings": { "foreground": "#D95100" }
         },
         {
             "name": "Python - Named Constants",
             "scope": "source.python constant.other.caps.python",
-            "settings": { "foreground": "#986D00" }
+            "settings": { "foreground": "#D95100" }
         },
         {
             "name": "Python - Operators",
@@ -2353,7 +2391,7 @@
                 "source.js keyword.control.from.js",
                 "source.js keyword.control.as.js"
             ],
-            "settings": { "foreground": "#005E3C" }
+            "settings": { "foreground": "#009246" }
         },
         {
             "name": "JavaScript - Declaration Keywords",
@@ -2361,17 +2399,17 @@
                 "source.js storage.type.function.js",
                 "source.js storage.type.class.js"
             ],
-            "settings": { "foreground": "#008548" }
+            "settings": { "foreground": "#009246" }
         },
         {
             "name": "JavaScript - Property Accessor Keywords",
             "scope": "source.js storage.type.property.js",
-            "settings": { "foreground": "#008548" }
+            "settings": { "foreground": "#009246" }
         },
         {
             "name": "JavaScript - Variable Declaration Keywords",
             "scope": "source.js storage.type.js",
-            "settings": { "foreground": "#008548" }
+            "settings": { "foreground": "#009246" }
         },
         {
             "name": "JavaScript - Modifiers and Async Keywords",
@@ -2379,7 +2417,7 @@
                 "source.js storage.modifier.async.js",
                 "source.js storage.modifier.js"
             ],
-            "settings": { "foreground": "#005E3C" }
+            "settings": { "foreground": "#005433" }
         },
         {
             "name": "JavaScript - Control Keywords",
@@ -2391,7 +2429,7 @@
                 "source.js keyword.control.trycatch.js",
                 "source.js keyword.control.switch.js"
             ],
-            "settings": { "foreground": "#AA3A28" }
+            "settings": { "foreground": "#CC2118" }
         },
         {
             "name": "JavaScript - Object Creation Keyword",
@@ -2399,7 +2437,7 @@
                 "source.js keyword.control.new.js",
                 "source.js keyword.operator.new.js"
             ],
-            "settings": { "foreground": "#008548" }
+            "settings": { "foreground": "#009246" }
         },
         {
             "name": "JavaScript - Class Names",
@@ -2409,7 +2447,7 @@
                 "source.js support.class.js",
                 "source.js support.class.promise.js"
             ],
-            "settings": { "foreground": "#008548" }
+            "settings": { "foreground": "#009246" }
         },
         {
             "name": "JavaScript - Function Names",
@@ -2443,7 +2481,7 @@
                 "source.js variable.language.super.js",
                 "source.js variable.language.arguments.js"
             ],
-            "settings": { "foreground": "#005E3C" }
+            "settings": { "foreground": "#006F43" }
         },
         {
             "name": "JavaScript - Builtin Types",
@@ -2451,7 +2489,7 @@
                 "source.js support.type.builtin.js",
                 "source.js support.type.primitive.js"
             ],
-            "settings": { "foreground": "#986D00" }
+            "settings": { "foreground": "#D95100" }
         },
         {
             "name": "JavaScript - Strings and Templates",
@@ -2504,7 +2542,7 @@
                 "source.js constant.numeric",
                 "source.js storage.type.numeric.bigint.js"
             ],
-            "settings": { "foreground": "#986D00" }
+            "settings": { "foreground": "#D95100" }
         },
         {
             "name": "JavaScript - Boolean Literals",
@@ -2512,7 +2550,7 @@
                 "source.js constant.language.boolean.true.js",
                 "source.js constant.language.boolean.false.js"
             ],
-            "settings": { "foreground": "#986D00" }
+            "settings": { "foreground": "#D95100" }
         },
         {
             "name": "JavaScript - Null and Undefined Literals",
@@ -2520,7 +2558,7 @@
                 "source.js constant.language.null.js",
                 "source.js constant.language.undefined.js"
             ],
-            "settings": { "foreground": "#986D00" }
+            "settings": { "foreground": "#D95100" }
         },
         {
             "name": "JavaScript - Other Constants",
@@ -2530,7 +2568,7 @@
                 "source.js support.constant.js",
                 "source.js variable.other.constant.js"
             ],
-            "settings": { "foreground": "#986D00" }
+            "settings": { "foreground": "#D95100" }
         },
         {
             "name": "JavaScript - Operators",
@@ -2606,7 +2644,7 @@
                 "source.ts keyword.control.require.ts",
                 "source.tsx keyword.control.require.tsx"
             ],
-            "settings": { "foreground": "#005E3C" }
+            "settings": { "foreground": "#009246" }
         },
         {
             "name": "TypeScript - Declaration Keywords",
@@ -2626,7 +2664,7 @@
                 "source.ts keyword.control.type.ts",
                 "source.tsx keyword.control.type.tsx"
             ],
-            "settings": { "foreground": "#008548" }
+            "settings": { "foreground": "#009246" }
         },
         {
             "name": "TypeScript - Property Accessor Keywords",
@@ -2634,7 +2672,7 @@
                 "source.ts storage.type.property.ts",
                 "source.tsx storage.type.property.tsx"
             ],
-            "settings": { "foreground": "#008548" }
+            "settings": { "foreground": "#009246" }
         },
         {
             "name": "TypeScript - Variable Declaration Keywords",
@@ -2642,7 +2680,7 @@
                 "source.ts storage.type.ts",
                 "source.tsx storage.type.tsx"
             ],
-            "settings": { "foreground": "#008548" }
+            "settings": { "foreground": "#009246" }
         },
         {
             "name": "TypeScript - Modifiers and Async Keywords",
@@ -2652,7 +2690,7 @@
                 "source.ts storage.modifier.async.ts",
                 "source.tsx storage.modifier.async.tsx"
             ],
-            "settings": { "foreground": "#005E3C" }
+            "settings": { "foreground": "#005433" }
         },
         {
             "name": "TypeScript - Control Keywords",
@@ -2664,7 +2702,7 @@
                 "source.ts keyword.other.ts",
                 "source.tsx keyword.other.tsx"
             ],
-            "settings": { "foreground": "#AA3A28" }
+            "settings": { "foreground": "#CC2118" }
         },
         {
             "name": "TypeScript - Object Creation Keyword",
@@ -2674,7 +2712,7 @@
                 "source.ts keyword.operator.new.ts",
                 "source.tsx keyword.operator.new.tsx"
             ],
-            "settings": { "foreground": "#008548" }
+            "settings": { "foreground": "#009246" }
         },
         {
             "name": "TypeScript - Type Operators",
@@ -2698,7 +2736,7 @@
                 "source.ts keyword.operator.type.modifier.ts",
                 "source.tsx keyword.operator.type.modifier.tsx"
             ],
-            "settings": { "foreground": "#005E3C" }
+            "settings": { "foreground": "#006F43" }
         },
         {
             "name": "TypeScript - Class Names",
@@ -2710,7 +2748,7 @@
                 "source.ts support.class.ts",
                 "source.tsx support.class.tsx"
             ],
-            "settings": { "foreground": "#008548" }
+            "settings": { "foreground": "#009246" }
         },
         {
             "name": "TypeScript - Interface and Enum Names",
@@ -2720,7 +2758,7 @@
                 "source.ts entity.name.type.enum.ts",
                 "source.tsx entity.name.type.enum.tsx"
             ],
-            "settings": { "foreground": "#008548" }
+            "settings": { "foreground": "#009246" }
         },
         {
             "name": "TypeScript - Type Alias and Type Names",
@@ -2730,7 +2768,7 @@
                 "source.ts entity.name.type.ts",
                 "source.tsx entity.name.type.tsx"
             ],
-            "settings": { "foreground": "#008548" }
+            "settings": { "foreground": "#009246" }
         },
         {
             "name": "TypeScript - Namespace Names",
@@ -2738,7 +2776,7 @@
                 "source.ts entity.name.type.module.ts",
                 "source.tsx entity.name.type.module.tsx"
             ],
-            "settings": { "foreground": "#005E3C" }
+            "settings": { "foreground": "#CC2118" }
         },
         {
             "name": "TypeScript - Function and Method Names",
@@ -2796,7 +2834,7 @@
                 "source.ts variable.language.arguments.ts",
                 "source.tsx variable.language.arguments.tsx"
             ],
-            "settings": { "foreground": "#005E3C" }
+            "settings": { "foreground": "#006F43" }
         },
         {
             "name": "TypeScript - Builtin Types",
@@ -2806,7 +2844,7 @@
                 "source.ts support.type.primitive.ts",
                 "source.tsx support.type.primitive.tsx"
             ],
-            "settings": { "foreground": "#986D00" }
+            "settings": { "foreground": "#D95100" }
         },
         {
             "name": "TypeScript - Strings and Templates",
@@ -2880,7 +2918,7 @@
                 "source.ts storage.type.numeric.bigint.ts",
                 "source.tsx storage.type.numeric.bigint.tsx"
             ],
-            "settings": { "foreground": "#986D00" }
+            "settings": { "foreground": "#D95100" }
         },
         {
             "name": "TypeScript - Boolean Literals",
@@ -2890,7 +2928,7 @@
                 "source.ts constant.language.boolean.false.ts",
                 "source.tsx constant.language.boolean.false.tsx"
             ],
-            "settings": { "foreground": "#986D00" }
+            "settings": { "foreground": "#D95100" }
         },
         {
             "name": "TypeScript - Null and Undefined Literals",
@@ -2900,7 +2938,7 @@
                 "source.ts constant.language.undefined.ts",
                 "source.tsx constant.language.undefined.tsx"
             ],
-            "settings": { "foreground": "#986D00" }
+            "settings": { "foreground": "#D95100" }
         },
         {
             "name": "TypeScript - Other Constants",
@@ -2914,7 +2952,7 @@
                 "source.ts variable.other.constant.ts",
                 "source.tsx variable.other.constant.tsx"
             ],
-            "settings": { "foreground": "#986D00" }
+            "settings": { "foreground": "#D95100" }
         },
         {
             "name": "TypeScript - Decorators",
@@ -2922,12 +2960,12 @@
                 "source.ts meta.decorator.ts",
                 "source.tsx meta.decorator.tsx"
             ],
-            "settings": { "foreground": "#005E3C" }
+            "settings": { "foreground": "#006F43" }
         },
         {
             "name": "TypeScript - JSX Element Names",
             "scope": "source.tsx entity.name.tag.tsx",
-            "settings": { "foreground": "#008548" }
+            "settings": { "foreground": "#009246" }
         },
         {
             "name": "TypeScript - JSX Component Names",
@@ -2937,7 +2975,7 @@
         {
             "name": "TypeScript - JSX Attribute Names",
             "scope": "source.tsx entity.other.attribute-name.tsx",
-            "settings": { "foreground": "#005E3C" }
+            "settings": { "foreground": "#006F43" }
         },
         {
             "name": "TypeScript - JSX Entities",
@@ -3004,7 +3042,7 @@
                 "source.json.comments support.type.property-name.json.comments"
             ],
             "settings": {
-                "foreground": "#008548"
+                "foreground": "#009246"
             }
         },
         {
@@ -3060,7 +3098,7 @@
                 "source.json.comments constant.numeric.json.comments"
             ],
             "settings": {
-                "foreground": "#986D00"
+                "foreground": "#D95100"
             }
         },
         {
@@ -3070,7 +3108,7 @@
                 "source.json.comments constant.language.json.comments"
             ],
             "settings": {
-                "foreground": "#986D00"
+                "foreground": "#D95100"
             }
         },
         {
@@ -3121,6 +3159,156 @@
             }
         },
         // =====================================================
+        // YAML: mapping keys, values, anchors, tags, and punctuation
+        // =====================================================
+        {
+            "name": "YAML - Base Text",
+            "scope": "source.yaml",
+            "settings": { "foreground": "#3F3F3F" }
+        },
+        {
+            "name": "YAML - Keys",
+            "scope": [
+                "source.yaml entity.name.tag",
+                "source.yaml support.type.property-name",
+                "meta.map.key.yaml entity.name.tag.yaml",
+                "meta.flow.map.key.yaml entity.name.tag.yaml",
+                "meta.map.key.yaml punctuation.definition.string",
+                "meta.flow.map.key.yaml punctuation.definition.string"
+            ],
+            "settings": { "foreground": "#009246" }
+        },
+        {
+            "name": "YAML - Strings",
+            "scope": [
+                "source.yaml string",
+                "source.yaml string.quoted",
+                "source.yaml punctuation.definition.string"
+            ],
+            "settings": { "foreground": "#007B96" }
+        },
+        {
+            "name": "YAML - Numbers and Constants",
+            "scope": [
+                "source.yaml constant.numeric",
+                "source.yaml constant.language"
+            ],
+            "settings": { "foreground": "#D95100" }
+        },
+        {
+            "name": "YAML - Anchors and Aliases",
+            "scope": [
+                "keyword.control.flow.anchor.yaml",
+                "keyword.control.flow.alias.yaml",
+                "variable.other.anchor.yaml",
+                "variable.other.alias.yaml"
+            ],
+            "settings": { "foreground": "#006F43" }
+        },
+        {
+            "name": "YAML - Tags",
+            "scope": [
+                "source.yaml storage.type.tag",
+                "source.yaml storage.type.tag-handle",
+                "source.yaml support.type.tag-prefix"
+            ],
+            "settings": { "foreground": "#155FD6" }
+        },
+        {
+            "name": "YAML - Directives",
+            "scope": [
+                "source.yaml keyword.other.directive",
+                "source.yaml string.unquoted.directive-name"
+            ],
+            "settings": { "foreground": "#006F43" }
+        },
+        {
+            "name": "YAML - Separators and Scalar Indicators",
+            "scope": [
+                "source.yaml punctuation",
+                "source.yaml entity.other.document",
+                "keyword.control.flow.block-scalar.folded.yaml",
+                "keyword.control.flow.block-scalar.literal.yaml",
+                "storage.modifier.chomping-indicator.yaml"
+            ],
+            "settings": { "foreground": "#526273" }
+        },
+        {
+            "name": "YAML - Escapes",
+            "scope": "source.yaml constant.character.escape",
+            "settings": { "foreground": "#155FD6" }
+        },
+        {
+            "name": "YAML - Comments",
+            "scope": [
+                "source.yaml comment",
+                "source.yaml punctuation.definition.comment"
+            ],
+            "settings": { "foreground": "#64748B" }
+        },
+        {
+            "name": "YAML - Invalid",
+            "scope": "source.yaml invalid.illegal",
+            "settings": { "foreground": "#BA1A1A", "fontStyle": "underline" }
+        },
+        // =====================================================
+        // Dotenv: variable definitions, values, and substitutions
+        // =====================================================
+        {
+            "name": "Dotenv - Base Text",
+            "scope": "source.dotenv",
+            "settings": { "foreground": "#3F3F3F" }
+        },
+        {
+            "name": "Dotenv - Variable Names",
+            "scope": "source.dotenv variable.key",
+            "settings": { "foreground": "#009246" }
+        },
+        {
+            "name": "Dotenv - Export Keyword",
+            "scope": "source.dotenv keyword.key.export",
+            "settings": { "foreground": "#005433" }
+        },
+        {
+            "name": "Dotenv - Values",
+            "scope": [
+                "source.dotenv property.value",
+                "source.dotenv string.quoted"
+            ],
+            "settings": { "foreground": "#007B96" }
+        },
+        {
+            "name": "Dotenv - Numbers and Constants",
+            "scope": [
+                "source.dotenv constant.numeric",
+                "source.dotenv constant.language"
+            ],
+            "settings": { "foreground": "#D95100" }
+        },
+        {
+            "name": "Dotenv - Variable References",
+            "scope": "source.dotenv variable.interpolation",
+            "settings": { "foreground": "#155FD6" }
+        },
+        {
+            "name": "Dotenv - Separators",
+            "scope": [
+                "source.dotenv keyword.operator",
+                "source.dotenv keyword.interpolation"
+            ],
+            "settings": { "foreground": "#526273" }
+        },
+        {
+            "name": "Dotenv - Escapes",
+            "scope": "source.dotenv constant.character.escape",
+            "settings": { "foreground": "#155FD6" }
+        },
+        {
+            "name": "Dotenv - Comments",
+            "scope": "source.dotenv comment",
+            "settings": { "foreground": "#64748B" }
+        },
+        // =====================================================
         // TOML: keys, tables, values, dates, and punctuation
         // =====================================================
         {
@@ -3144,7 +3332,7 @@
             "name": "TOML - Keys",
             "scope": "source.toml support.type.property-name",
             "settings": {
-                "foreground": "#008548"
+                "foreground": "#009246"
             }
         },
         {
@@ -3154,7 +3342,7 @@
                 "source.toml support.type.property-name.array"
             ],
             "settings": {
-                "foreground": "#005E3C"
+                "foreground": "#006F43"
             }
         },
         {
@@ -3174,14 +3362,14 @@
                 "source.toml constant.language.boolean"
             ],
             "settings": {
-                "foreground": "#986D00"
+                "foreground": "#D95100"
             }
         },
         {
             "name": "TOML - Dates and Times",
             "scope": "source.toml constant.other.time",
             "settings": {
-                "foreground": "#986D00"
+                "foreground": "#D95100"
             }
         },
         {
@@ -3245,7 +3433,7 @@
                 "source.csv.karvulas meta.record.header.csv meta.column.1.csv",
                 "source.csv.karvulas meta.record.data.csv meta.column.1.csv"
             ],
-            "settings": { "foreground": "#008548" }
+            "settings": { "foreground": "#009246" }
         },
         {
             "name": "CSV - Column 2",
@@ -3261,7 +3449,7 @@
                 "source.csv.karvulas meta.record.header.csv meta.column.3.csv",
                 "source.csv.karvulas meta.record.data.csv meta.column.3.csv"
             ],
-            "settings": { "foreground": "#AA3A28" }
+            "settings": { "foreground": "#CC2118" }
         },
         {
             "name": "CSV - Column 4",
@@ -3277,7 +3465,7 @@
                 "source.csv.karvulas meta.record.header.csv meta.column.5.csv",
                 "source.csv.karvulas meta.record.data.csv meta.column.5.csv"
             ],
-            "settings": { "foreground": "#986D00" }
+            "settings": { "foreground": "#D95100" }
         },
         // =====================================================
         // MARKDOWN: headings, emphasis, links, and code blocks
@@ -3352,7 +3540,7 @@
             "name": "Markdown - Heading Markers",
             "scope": "text.html.markdown punctuation.definition.heading.markdown",
             "settings": {
-                "foreground": "#008548"
+                "foreground": "#009246"
             }
         },
         {
@@ -3389,7 +3577,7 @@
                 "text.html.markdown punctuation.definition.italic.markdown"
             ],
             "settings": {
-                "foreground": "#008548"
+                "foreground": "#009246"
             }
         },
         {
@@ -3429,7 +3617,7 @@
                 "text.html.markdown fenced_code.block.language.attributes.markdown"
             ],
             "settings": {
-                "foreground": "#008548"
+                "foreground": "#009246"
             }
         },
         {
@@ -3451,23 +3639,34 @@
                 "text.html.markdown meta.embedded.block entity.name.type",
                 "text.html.markdown meta.embedded.block support.type.property-name"
             ],
-            "settings": { "foreground": "#008548" }
+            "settings": { "foreground": "#009246" }
         },
         {
-            "name": "Markdown - Embedded Modifiers and Imports",
+            "name": "Markdown - Embedded Modifiers",
+            "scope": "text.html.markdown meta.embedded.block storage.modifier",
+            "settings": { "foreground": "#005433" }
+        },
+        {
+            "name": "Markdown - Embedded Module Keywords",
             "scope": [
-                "text.html.markdown meta.embedded.block storage.modifier",
                 "text.html.markdown meta.embedded.block keyword.control.import",
                 "text.html.markdown meta.embedded.block keyword.control.export",
+                "text.html.markdown meta.embedded.block keyword.other.directive.using"
+            ],
+            "settings": { "foreground": "#009246" }
+        },
+        {
+            "name": "Markdown - Embedded Namespace Names",
+            "scope": [
                 "text.html.markdown meta.embedded.block entity.name.namespace",
                 "text.html.markdown meta.embedded.block entity.name.type.namespace"
             ],
-            "settings": { "foreground": "#005E3C" }
+            "settings": { "foreground": "#CC2118" }
         },
         {
             "name": "Markdown - Embedded Control Flow",
             "scope": "text.html.markdown meta.embedded.block keyword.control",
-            "settings": { "foreground": "#AA3A28" }
+            "settings": { "foreground": "#CC2118" }
         },
         {
             "name": "Markdown - Embedded Functions and Escapes",
@@ -3503,7 +3702,7 @@
                 "text.html.markdown meta.embedded.block entity.name.type.numeric",
                 "text.html.markdown meta.embedded.block entity.name.type.primitive"
             ],
-            "settings": { "foreground": "#986D00" }
+            "settings": { "foreground": "#D95100" }
         },
         {
             "name": "Markdown - Embedded Operators and Format Fields",
@@ -3572,7 +3771,7 @@
             "name": "Markdown - List Markers",
             "scope": "text.html.markdown punctuation.definition.list.begin.markdown",
             "settings": {
-                "foreground": "#008548"
+                "foreground": "#009246"
             }
         },
         {
@@ -3595,7 +3794,7 @@
             "name": "Markdown - Table Pipes",
             "scope": "text.html.markdown punctuation.definition.table.markdown",
             "settings": {
-                "foreground": "#008548"
+                "foreground": "#009246"
             }
         },
         {
@@ -3644,13 +3843,13 @@
         // =====================================================
         // C and C++: IntelliSense and clangd semantic highlighting
         // =====================================================
-        "namespace:c": "#005E3C",
-        "type:c": "#008548",
-        "class:c": "#008548",
-        "struct:c": "#008548",
-        "enum:c": "#008548",
-        "typeParameter:c": "#008548",
-        "type.defaultLibrary:c": "#986D00",
+        "namespace:c": "#CC2118",
+        "type:c": "#009246",
+        "class:c": "#009246",
+        "struct:c": "#009246",
+        "enum:c": "#009246",
+        "typeParameter:c": "#009246",
+        "type.defaultLibrary:c": "#D95100",
         "function:c": "#155FD6",
         "method:c": "#155FD6",
         "macro:c": "#155FD6",
@@ -3658,21 +3857,21 @@
         "property:c": "#080808",
         "parameter:c": "#3F3F3F",
         "variable:c": "#3F3F3F",
-        "variable.readonly:c": "#986D00",
-        "number:c": "#986D00",
+        "variable.readonly:c": "#D95100",
+        "number:c": "#D95100",
         "string:c": "#007B96",
         "comment:c": "#64748B",
         "operator:c": "#526273",
         "bracket:c": "#526273",
-        "modifier:c": "#005E3C",
-        "label:c": "#005E3C",
-        "namespace:cpp": "#005E3C",
-        "type:cpp": "#008548",
-        "class:cpp": "#008548",
-        "struct:cpp": "#008548",
-        "enum:cpp": "#008548",
-        "typeParameter:cpp": "#008548",
-        "type.defaultLibrary:cpp": "#986D00",
+        "modifier:c": "#005433",
+        "label:c": "#006F43",
+        "namespace:cpp": "#CC2118",
+        "type:cpp": "#009246",
+        "class:cpp": "#009246",
+        "struct:cpp": "#009246",
+        "enum:cpp": "#009246",
+        "typeParameter:cpp": "#009246",
+        "type.defaultLibrary:cpp": "#D95100",
         "function:cpp": "#155FD6",
         "method:cpp": "#155FD6",
         "macro:cpp": "#155FD6",
@@ -3680,23 +3879,23 @@
         "property:cpp": "#080808",
         "parameter:cpp": "#3F3F3F",
         "variable:cpp": "#3F3F3F",
-        "variable.readonly:cpp": "#986D00",
-        "number:cpp": "#986D00",
+        "variable.readonly:cpp": "#D95100",
+        "number:cpp": "#D95100",
         "string:cpp": "#007B96",
         "comment:cpp": "#64748B",
         "operator:cpp": "#526273",
         "bracket:cpp": "#526273",
-        "modifier:cpp": "#005E3C",
-        "label:cpp": "#005E3C",
-        "templateType:cpp": "#008548",
-        "concept:cpp": "#008548",
-        "*.deduced:cpp": "#986D00",
+        "modifier:cpp": "#005433",
+        "label:cpp": "#006F43",
+        "templateType:cpp": "#009246",
+        "concept:cpp": "#009246",
+        "*.deduced:cpp": "#D95100",
         "*.constructorOrDestructor:cpp": "#155FD6",
         "templateFunction:cpp": "#155FD6",
         "operatorOverload:cpp": "#155FD6",
         "memberOperatorOverload:cpp": "#155FD6",
         "newOperator:cpp": "#526273",
-        "numberLiteral:cpp": "#986D00",
+        "numberLiteral:cpp": "#D95100",
         "stringLiteral:cpp": "#007B96",
         "customLiteral:cpp": "#155FD6",
         // =====================================================
@@ -3704,40 +3903,40 @@
         // =====================================================
         // Keep generic keyword tokens unstyled so TextMate can distinguish
         // modifiers, type keywords, literals, and individual control keywords.
-        "controlKeyword:csharp": "#AA3A28",
-        "namespace:csharp": "#005E3C",
-        "module:csharp": "#005E3C",
-        "class:csharp": "#008548",
-        "recordClass:csharp": "#008548",
-        "interface:csharp": "#008548",
-        "struct:csharp": "#008548",
-        "recordStruct:csharp": "#008548",
-        "enum:csharp": "#008548",
-        "delegate:csharp": "#008548",
-        "type:csharp": "#008548",
-        "typeParameter:csharp": "#008548",
+        "controlKeyword:csharp": "#CC2118",
+        "namespace:csharp": "#CC2118",
+        "module:csharp": "#006F43",
+        "class:csharp": "#009246",
+        "recordClass:csharp": "#009246",
+        "interface:csharp": "#009246",
+        "struct:csharp": "#009246",
+        "recordStruct:csharp": "#009246",
+        "enum:csharp": "#009246",
+        "delegate:csharp": "#009246",
+        "type:csharp": "#009246",
+        "typeParameter:csharp": "#009246",
         "function:csharp": "#155FD6",
         "method:csharp": "#155FD6",
         "extensionMethod:csharp": "#155FD6",
         "property:csharp": "#080808",
         "field:csharp": "#3F3F3F",
-        "event:csharp": "#986D00",
+        "event:csharp": "#D95100",
         "parameter:csharp": "#3F3F3F",
         "variable:csharp": "#3F3F3F",
-        "constant:csharp": "#986D00",
+        "constant:csharp": "#D95100",
         "enumMember:csharp": "#155FD6",
         "operator:csharp": "#526273",
         "operatorOverloaded:csharp": "#526273",
-        "macro:csharp": "#005E3C",
+        "macro:csharp": "#006F43",
         "string:csharp": "#007B96",
         "stringVerbatim:csharp": "#007B96",
         "stringEscapeCharacter:csharp": "#155FD6",
-        "number:csharp": "#986D00",
+        "number:csharp": "#D95100",
         "comment:csharp": "#64748B",
         "label:csharp": "#3F3F3F",
         "punctuation:csharp": "#526273",
         "preprocessorText:csharp": "#64748B",
-        "decorator:csharp": "#008548",
+        "decorator:csharp": "#009246",
         "xmlDocCommentText:csharp": "#64748B",
         "xmlDocCommentName:csharp": "#64748B",
         "xmlDocCommentDelimiter:csharp": "#64748B",
@@ -3758,36 +3957,36 @@
         "regexSelfEscapedCharacter:csharp": "#155FD6",
         "regexOtherEscape:csharp": "#155FD6",
         "jsonComment:csharp": "#64748B",
-        "jsonNumber:csharp": "#986D00",
+        "jsonNumber:csharp": "#D95100",
         "jsonString:csharp": "#007B96",
-        "jsonKeyword:csharp": "#986D00",
+        "jsonKeyword:csharp": "#D95100",
         "jsonText:csharp": "#007B96",
         "jsonOperator:csharp": "#526273",
         "jsonPunctuation:csharp": "#526273",
         "jsonArray:csharp": "#526273",
         "jsonObject:csharp": "#526273",
-        "jsonPropertyName:csharp": "#008548",
-        "jsonConstructorName:csharp": "#008548",
+        "jsonPropertyName:csharp": "#009246",
+        "jsonConstructorName:csharp": "#009246",
         "excludedCode:csharp": "#94A3B8",
         // =====================================================
         // Kotlin: language-server semantic highlighting
         // =====================================================
         // Let TextMate distinguish different kinds of keywords.
-        "namespace:kotlin": "#005E3C",
-        "type:kotlin": "#008548",
-        "class:kotlin": "#008548",
-        "interface:kotlin": "#008548",
-        "enum:kotlin": "#008548",
-        "typeParameter:kotlin": "#008548",
+        "namespace:kotlin": "#CC2118",
+        "type:kotlin": "#009246",
+        "class:kotlin": "#009246",
+        "interface:kotlin": "#009246",
+        "enum:kotlin": "#009246",
+        "typeParameter:kotlin": "#009246",
         "function:kotlin": "#155FD6",
         "method:kotlin": "#155FD6",
         "enumMember:kotlin": "#155FD6",
-        "decorator:kotlin": "#005E3C",
+        "decorator:kotlin": "#006F43",
         "parameter:kotlin": "#3F3F3F",
         "variable:kotlin": "#3F3F3F",
         "property:kotlin": "#080808",
         "string:kotlin": "#007B96",
-        "number:kotlin": "#986D00",
+        "number:kotlin": "#D95100",
         "operator:kotlin": "#526273",
         "comment:kotlin": "#64748B",
         // =====================================================
@@ -3795,15 +3994,15 @@
         // =====================================================
         // Leave generic keywords to TextMate to preserve separate colors
         // for declarations, modifiers, and control flow.
-        "keyword.controlFlow:rust": "#AA3A28",
-        "namespace:rust": "#005E3C",
-        "module:rust": "#005E3C",
+        "keyword.controlFlow:rust": "#CC2118",
+        "namespace:rust": "#CC2118",
+        "module:rust": "#CC2118",
         "function:rust": "#155FD6",
         "method:rust": "#155FD6",
         "macro:rust": "#155FD6",
         "procMacro:rust": "#155FD6",
-        "toolModule:rust": "#005E3C",
-        "selfKeyword:rust": "#005E3C",
+        "toolModule:rust": "#006F43",
+        "selfKeyword:rust": "#006F43",
         "lifetime:rust": "#007B96",
         "label:rust": "#007B96",
         "escapeSequence:rust": "#155FD6",
@@ -3826,31 +4025,31 @@
         "semicolon:rust": "#526273",
         "macroBang:rust": "#526273",
         "variable.callable:rust": "#155FD6",
-        "class:rust": "#008548",
-        "type:rust": "#008548",
-        "struct:rust": "#008548",
-        "enum:rust": "#008548",
+        "class:rust": "#009246",
+        "type:rust": "#009246",
+        "struct:rust": "#009246",
+        "enum:rust": "#009246",
         "enumMember:rust": "#155FD6",
-        "interface:rust": "#008548",
-        "trait:rust": "#008548",
-        "typeAlias:rust": "#008548",
-        "union:rust": "#008548",
-        "typeParameter:rust": "#008548",
-        "selfTypeKeyword:rust": "#005E3C",
-        "attribute:rust": "#008548",
-        "decorator:rust": "#008548",
-        "builtinAttribute:rust": "#008548",
-        "derive:rust": "#008548",
-        "deriveHelper:rust": "#008548",
-        "builtinType:rust": "#986D00",
-        "constParameter:rust": "#986D00",
-        "constant:rust": "#986D00",
-        "const:rust": "#986D00",
-        "static:rust": "#986D00",
-        "variable.constant:rust": "#986D00",
-        "property.constant:rust": "#986D00",
-        "number:rust": "#986D00",
-        "boolean:rust": "#986D00",
+        "interface:rust": "#009246",
+        "trait:rust": "#009246",
+        "typeAlias:rust": "#009246",
+        "union:rust": "#009246",
+        "typeParameter:rust": "#009246",
+        "selfTypeKeyword:rust": "#006F43",
+        "attribute:rust": "#009246",
+        "decorator:rust": "#009246",
+        "builtinAttribute:rust": "#009246",
+        "derive:rust": "#009246",
+        "deriveHelper:rust": "#009246",
+        "builtinType:rust": "#D95100",
+        "constParameter:rust": "#D95100",
+        "constant:rust": "#D95100",
+        "const:rust": "#D95100",
+        "static:rust": "#D95100",
+        "variable.constant:rust": "#D95100",
+        "property.constant:rust": "#D95100",
+        "number:rust": "#D95100",
+        "boolean:rust": "#D95100",
         "field:rust": "#3F3F3F",
         "variable:rust": "#3F3F3F",
         "parameter:rust": "#3F3F3F",
@@ -3866,37 +4065,37 @@
         // TOML: Taplo semantic highlighting
         // =====================================================
         // These tokens identify keys with array or inline-table values.
-        "tomlArrayKey:toml": "#008548",
-        "tomlTableKey:toml": "#008548",
+        "tomlArrayKey:toml": "#009246",
+        "tomlTableKey:toml": "#009246",
         // =====================================================
         // Python: Pylance semantic highlighting
         // =====================================================
         // Keep generic keyword tokens unstyled so TextMate can color
         // imports, declarations, and control flow independently.
-        "module:python": "#005E3C",
-        "class:python": "#008548",
-        "class.builtin:python": "#986D00",
-        "enum:python": "#008548",
-        "type:python": "#008548",
-        "typeParameter:python": "#008548",
+        "module:python": "#CC2118",
+        "class:python": "#009246",
+        "class.builtin:python": "#D95100",
+        "enum:python": "#009246",
+        "type:python": "#009246",
+        "typeParameter:python": "#009246",
         "function:python": "#155FD6",
         "member:python": "#155FD6",
         "method:python": "#155FD6",
         "magicFunction:python": "#155FD6",
-        "function.decorator:python": "#005E3C",
-        "class.decorator:python": "#005E3C",
+        "function.decorator:python": "#006F43",
+        "class.decorator:python": "#006F43",
         "property:python": "#080808",
         "parameter:python": "#3F3F3F",
-        "selfParameter:python": "#005E3C",
-        "clsParameter:python": "#005E3C",
+        "selfParameter:python": "#006F43",
+        "clsParameter:python": "#006F43",
         "variable:python": "#3F3F3F",
-        "variable.readonly:python": "#986D00",
-        "constant:python": "#986D00",
-        "builtinConstant:python": "#986D00",
+        "variable.readonly:python": "#D95100",
+        "constant:python": "#D95100",
+        "builtinConstant:python": "#D95100",
         "enumMember:python": "#155FD6",
         "operator:python": "#526273",
         "intrinsic:python": "#155FD6",
-        "number:python": "#986D00",
+        "number:python": "#D95100",
         "string:python": "#007B96",
         "string.escapeCharacter:python": "#155FD6",
         "comment:python": "#64748B",
@@ -3913,18 +4112,18 @@
         // =====================================================
         // Leave generic keywords to TextMate so import, control, and new
         // keep their distinct colors.
-        "namespace:javascript": "#005E3C",
-        "class:javascript": "#008548",
-        "enum:javascript": "#008548",
-        "type:javascript": "#008548",
-        "typeParameter:javascript": "#008548",
+        "namespace:javascript": "#CC2118",
+        "class:javascript": "#009246",
+        "enum:javascript": "#009246",
+        "type:javascript": "#009246",
+        "typeParameter:javascript": "#009246",
         "function:javascript": "#155FD6",
         "method:javascript": "#155FD6",
         "property:javascript": "#080808",
         "parameter:javascript": "#3F3F3F",
         "enumMember:javascript": "#155FD6",
         "string:javascript": "#007B96",
-        "number:javascript": "#986D00",
+        "number:javascript": "#D95100",
         "regexp:javascript": "#007B96",
         "operator:javascript": "#526273",
         "comment:javascript": "#64748B",
@@ -3933,36 +4132,36 @@
         // =====================================================
         // Leave keywords and operators to TextMate so type operators,
         // declarations, and control flow retain their distinct colors.
-        "namespace:typescript": "#005E3C",
-        "class:typescript": "#008548",
-        "interface:typescript": "#008548",
-        "enum:typescript": "#008548",
-        "type:typescript": "#008548",
-        "typeParameter:typescript": "#008548",
+        "namespace:typescript": "#CC2118",
+        "class:typescript": "#009246",
+        "interface:typescript": "#009246",
+        "enum:typescript": "#009246",
+        "type:typescript": "#009246",
+        "typeParameter:typescript": "#009246",
         "function:typescript": "#155FD6",
         "method:typescript": "#155FD6",
         "property:typescript": "#080808",
         "parameter:typescript": "#3F3F3F",
         "enumMember:typescript": "#155FD6",
-        "decorator:typescript": "#005E3C",
+        "decorator:typescript": "#006F43",
         "string:typescript": "#007B96",
-        "number:typescript": "#986D00",
+        "number:typescript": "#D95100",
         "regexp:typescript": "#007B96",
         "comment:typescript": "#64748B",
-        "namespace:typescriptreact": "#005E3C",
-        "class:typescriptreact": "#008548",
-        "interface:typescriptreact": "#008548",
-        "enum:typescriptreact": "#008548",
-        "type:typescriptreact": "#008548",
-        "typeParameter:typescriptreact": "#008548",
+        "namespace:typescriptreact": "#CC2118",
+        "class:typescriptreact": "#009246",
+        "interface:typescriptreact": "#009246",
+        "enum:typescriptreact": "#009246",
+        "type:typescriptreact": "#009246",
+        "typeParameter:typescriptreact": "#009246",
         "function:typescriptreact": "#155FD6",
         "method:typescriptreact": "#155FD6",
         "property:typescriptreact": "#080808",
         "parameter:typescriptreact": "#3F3F3F",
         "enumMember:typescriptreact": "#155FD6",
-        "decorator:typescriptreact": "#005E3C",
+        "decorator:typescriptreact": "#006F43",
         "string:typescriptreact": "#007B96",
-        "number:typescriptreact": "#986D00",
+        "number:typescriptreact": "#D95100",
         "regexp:typescriptreact": "#007B96",
         "comment:typescriptreact": "#64748B"
     }
